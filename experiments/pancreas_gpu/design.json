@@ -1,0 +1,13 @@
+{
+  "dataset":"Pancreas", "file":"pancreas_scib.h5ad", "cells":16382,
+  "data_sha256":"54ef5338d84eca1cc4c0de2f8d54f663a2892b6736476c3b18919e11a88685b2",
+  "counts":[500,1000,1500,2000,3000,5000], "seeds":[17,29,43,71,101],
+  "tokenizer_seed":7, "neighbors":15, "fixed_resolution":1.0, "lower_gene_cap":512,
+  "qc":"At least 10 detected genes per cell, 10 cells per gene. Preserve the supplied fractional counts.",
+  "ranking":"Log1p CP10K from counts, Scanpy Seurat, global normalized dispersion descending with gene symbol tie break before either vocabulary.",
+  "matching":"5 x 5 quantile grid of mean log expression and fraction detected. Nearest 10 unused genes within bin, randomized with shortages filled from adjacent bins. Independent streams for replacement and extension.",
+  "primary":"AvgBIO expression minus frozen model on HVG1000 minus the corresponding gap on a matched panel. Average five clustering seeds within each panel, then report paired draws and sample SD.",
+  "graph":"15 exact Euclidean neighbors including self, UMAP connectivities, directed unweighted Louvain 0.1-2.0 by 0.1. Select maximum NMI with earliest tie. Also fixed 1.0.",
+  "robustness":"PCA 30 on the primary panels for all three methods. Common vocabulary 2000. Lower capacity of 512 gene tokens for each model on HVG5000.",
+  "models":"scGPT-human a24c237 final unit CLS, Geneformer V1 5d0082c penultimate non-pad mean. Frozen CUDA FP32."
+}

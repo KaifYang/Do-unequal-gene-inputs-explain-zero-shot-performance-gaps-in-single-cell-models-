@@ -1,0 +1,116 @@
+dataset,method,panel,candidates,recognized,retained_p50,clipped_cells,cells,clipped_fraction
+Pancreas,Expression,hvg2000,2000,2000,201.0,0,16382,0.0
+Pancreas,scGPT,nativeGPT,1200,1200,108.0,0,16382,0.0
+Pancreas,Geneformer,nativeGF,15881,15881,2048.0,9960,16382,0.6079843730924185
+Pancreas,scGPT,hvg2000,2000,1943,197.0,0,16382,0.0
+Pancreas,Geneformer,hvg2000,2000,1908,192.0,0,16382,0.0
+Pancreas,Expression,added17,2000,2000,204.0,0,16382,0.0
+Pancreas,scGPT,added17,2000,1930,195.0,0,16382,0.0
+Pancreas,Geneformer,added17,2000,1878,192.0,0,16382,0.0
+Pancreas,Expression,added29,2000,2000,205.0,0,16382,0.0
+Pancreas,scGPT,added29,2000,1918,194.0,0,16382,0.0
+Pancreas,Geneformer,added29,2000,1863,189.0,0,16382,0.0
+Pancreas,Expression,added43,2000,2000,204.0,0,16382,0.0
+Pancreas,scGPT,added43,2000,1912,196.0,0,16382,0.0
+Pancreas,Geneformer,added43,2000,1857,193.0,0,16382,0.0
+Pancreas,Expression,added71,2000,2000,204.0,0,16382,0.0
+Pancreas,scGPT,added71,2000,1921,196.0,0,16382,0.0
+Pancreas,Geneformer,added71,2000,1867,192.0,0,16382,0.0
+Pancreas,Expression,added101,2000,2000,205.0,0,16382,0.0
+Pancreas,scGPT,added101,2000,1919,197.0,0,16382,0.0
+Pancreas,Geneformer,added101,2000,1863,193.0,0,16382,0.0
+Pancreas,Expression,common2000,2000,2000,204.0,0,16382,0.0
+Pancreas,scGPT,common2000,2000,2000,204.0,0,16382,0.0
+Pancreas,Geneformer,common2000,2000,2000,204.0,0,16382,0.0
+PBMC 12k,Expression,hvg2000,2000,2000,204.0,0,12039,0.0
+PBMC 12k,Expression,added17,2000,2000,206.0,0,12039,0.0
+PBMC 12k,Expression,added29,2000,2000,206.0,0,12039,0.0
+PBMC 12k,Expression,added43,2000,2000,206.0,0,12039,0.0
+PBMC 12k,Expression,added71,2000,2000,206.0,0,12039,0.0
+PBMC 12k,Expression,added101,2000,2000,206.0,0,12039,0.0
+PBMC 12k,Expression,common2000,2000,2000,203.0,0,12039,0.0
+PBMC 12k,scGPT,nativeGPT,1200,1200,132.0,0,12039,0.0
+PBMC 12k,Geneformer,nativeGF,3239,3239,406.0,0,12039,0.0
+PBMC 12k,scGPT,hvg2000,2000,1951,198.0,0,12039,0.0
+PBMC 12k,Geneformer,hvg2000,2000,1936,198.0,0,12039,0.0
+PBMC 12k,scGPT,added17,2000,1947,201.0,0,12039,0.0
+PBMC 12k,Geneformer,added17,2000,1937,200.0,0,12039,0.0
+PBMC 12k,scGPT,added29,2000,1946,200.0,0,12039,0.0
+PBMC 12k,Geneformer,added29,2000,1936,200.0,0,12039,0.0
+PBMC 12k,scGPT,added43,2000,1946,201.0,0,12039,0.0
+PBMC 12k,Geneformer,added43,2000,1936,200.0,0,12039,0.0
+PBMC 12k,scGPT,added71,2000,1945,201.0,0,12039,0.0
+PBMC 12k,Geneformer,added71,2000,1935,200.0,0,12039,0.0
+PBMC 12k,scGPT,added101,2000,1947,201.0,0,12039,0.0
+PBMC 12k,Geneformer,added101,2000,1937,200.0,0,12039,0.0
+PBMC 12k,scGPT,common2000,2000,2000,203.0,0,12039,0.0
+PBMC 12k,Geneformer,common2000,2000,2000,203.0,0,12039,0.0
+PBMC 95k,Expression,hvg2000,2000,2000,50.0,0,94655,0.0
+PBMC 95k,Expression,added17,2000,2000,51.0,0,94655,0.0
+PBMC 95k,Expression,added29,2000,2000,51.0,0,94655,0.0
+PBMC 95k,Expression,added43,2000,2000,51.0,0,94655,0.0
+PBMC 95k,Expression,added71,2000,2000,51.0,0,94655,0.0
+PBMC 95k,Expression,added101,2000,2000,51.0,0,94655,0.0
+PBMC 95k,Expression,common2000,2000,2000,58.0,0,94655,0.0
+PBMC 95k,scGPT,nativeGPT,1200,1200,77.0,0,94655,0.0
+PBMC 95k,Geneformer,nativeGF,12816,12816,504.0,272,94655,0.00287359357667
+PBMC 95k,scGPT,hvg2000,2000,1768,49.0,0,94655,0.0
+PBMC 95k,Geneformer,hvg2000,2000,1473,47.0,0,94655,0.0
+PBMC 95k,scGPT,added17,2000,1737,50.0,0,94655,0.0
+PBMC 95k,Geneformer,added17,2000,1408,48.0,0,94655,0.0
+PBMC 95k,scGPT,added29,2000,1735,50.0,0,94655,0.0
+PBMC 95k,Geneformer,added29,2000,1397,48.0,0,94655,0.0
+PBMC 95k,scGPT,added43,2000,1752,49.0,0,94655,0.0
+PBMC 95k,Geneformer,added43,2000,1414,48.0,0,94655,0.0
+PBMC 95k,scGPT,added71,2000,1731,48.0,0,94655,0.0
+PBMC 95k,Geneformer,added71,2000,1406,47.0,0,94655,0.0
+PBMC 95k,scGPT,added101,2000,1714,49.0,0,94655,0.0
+PBMC 95k,Geneformer,added101,2000,1404,48.0,0,94655,0.0
+PBMC 95k,scGPT,common2000,2000,2000,58.0,0,94655,0.0
+PBMC 95k,Geneformer,common2000,2000,2000,58.0,0,94655,0.0
+Immune,Expression,hvg2000,2000,2000,77.0,0,328739,0.0
+Immune,Expression,added17,2000,2000,85.0,0,328739,0.0
+Immune,Expression,added29,2000,2000,85.0,0,328739,0.0
+Immune,Expression,added43,2000,2000,84.0,0,328739,0.0
+Immune,Expression,added71,2000,2000,84.0,0,328739,0.0
+Immune,Expression,added101,2000,2000,85.0,0,328739,0.0
+Immune,Expression,common2000,2000,2000,101.0,0,328739,0.0
+Immune,scGPT,nativeGPT,1200,1200,104.0,0,328739,0.0
+Immune,Geneformer,nativeGF,16967,16967,1649.0,79326,328739,0.241303891537
+Immune,scGPT,hvg2000,2000,1736,74.0,0,328739,0.0
+Immune,Geneformer,hvg2000,2000,1280,65.0,0,328739,0.0
+Immune,scGPT,added17,2000,1612,81.0,0,328739,0.0
+Immune,Geneformer,added17,2000,1118,72.0,0,328739,0.0
+Immune,scGPT,added29,2000,1611,82.0,0,328739,0.0
+Immune,Geneformer,added29,2000,1124,73.0,0,328739,0.0
+Immune,scGPT,added43,2000,1643,82.0,0,328739,0.0
+Immune,Geneformer,added43,2000,1146,73.0,0,328739,0.0
+Immune,scGPT,added71,2000,1641,82.0,0,328739,0.0
+Immune,Geneformer,added71,2000,1158,74.0,0,328739,0.0
+Immune,scGPT,added101,2000,1603,81.0,0,328739,0.0
+Immune,Geneformer,added101,2000,1123,74.0,0,328739,0.0
+Immune,scGPT,common2000,2000,2000,101.0,0,328739,0.0
+Immune,Geneformer,common2000,2000,2000,101.0,0,328739,0.0
+Tabula Sapiens,Expression,hvg2000,2000,2000,17.0,0,378299,0.0
+Tabula Sapiens,Expression,added17,2000,2000,17.0,0,378299,0.0
+Tabula Sapiens,Expression,added29,2000,2000,17.0,0,378299,0.0
+Tabula Sapiens,Expression,added43,2000,2000,17.0,0,378299,0.0
+Tabula Sapiens,Expression,added71,2000,2000,17.0,0,378299,0.0
+Tabula Sapiens,Expression,added101,2000,2000,17.0,0,378299,0.0
+Tabula Sapiens,Expression,common2000,2000,2000,84.0,0,378299,0.0
+Tabula Sapiens,scGPT,nativeGPT,1200,1200,8.0,0,378299,0.0
+Tabula Sapiens,Geneformer,nativeGF,19533,19533,2048.0,221050,378299,0.584326154708
+Tabula Sapiens,scGPT,hvg2000,2000,1293,16.0,0,378299,0.0
+Tabula Sapiens,Geneformer,hvg2000,2000,507,13.0,0,378299,0.0
+Tabula Sapiens,scGPT,added17,2000,1251,16.0,0,378299,0.0
+Tabula Sapiens,Geneformer,added17,2000,472,14.0,0,378299,0.0
+Tabula Sapiens,scGPT,added29,2000,1227,16.0,0,378299,0.0
+Tabula Sapiens,Geneformer,added29,2000,476,14.0,0,378299,0.0
+Tabula Sapiens,scGPT,added43,2000,1241,16.0,0,378299,0.0
+Tabula Sapiens,Geneformer,added43,2000,464,14.0,0,378299,0.0
+Tabula Sapiens,scGPT,added71,2000,1237,17.0,0,378299,0.0
+Tabula Sapiens,Geneformer,added71,2000,470,14.0,0,378299,0.0
+Tabula Sapiens,scGPT,added101,2000,1239,16.0,0,378299,0.0
+Tabula Sapiens,Geneformer,added101,2000,458,13.0,0,378299,0.0
+Tabula Sapiens,scGPT,common2000,2000,2000,84.0,3,378299,7.9302350786e-06
+Tabula Sapiens,Geneformer,common2000,2000,2000,84.0,0,378299,0.0

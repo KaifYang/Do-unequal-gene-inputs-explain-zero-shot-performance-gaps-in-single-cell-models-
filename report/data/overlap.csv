@@ -1,0 +1,6 @@
+first,second,n_first,n_second,intersection,fraction_first,fraction_second,jaccard,dataset
+nativeGPT,hvg2000,1200,2000,761,0.634166666667,0.3805,0.312013120131,Pancreas
+nativeGPT,hvg2000,1200,2000,909,0.7575,0.4545,0.396769969446,PBMC 12k
+nativeGPT,hvg2000,1200,2000,486,0.405,0.243,0.179071481209,PBMC 95k
+nativeGPT,hvg2000,1200,2000,924,0.77,0.462,0.405975395431,Immune
+nativeGPT,hvg2000,1200,2000,49,0.0408333333333,0.0245,0.0155506188512,Tabula Sapiens
